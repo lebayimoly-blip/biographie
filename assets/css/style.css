@@ -1,0 +1,117 @@
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background: #f8f8f8;
+    color: #222;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+    background: #000;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a.active {
+    color: #d4af37;
+}
+
+/* SLIDESHOW */
+.slideshow {
+    position: relative;
+    height: 100vh; /* Plein écran */
+    overflow: hidden;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Rendu premium */
+    opacity: 0;
+    transition: opacity 1s ease;
+    transform: scale(1.05); /* Évite les bords vides, réduit le recadrage */
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+/* INTRO */
+.intro {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #d4af37;
+    color: #000;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+/* TIMELINE */
+.timeline {
+    width: 80%;
+    margin: auto;
+    padding: 40px 0;
+}
+
+.event {
+    border-left: 3px solid #d4af37;
+    padding-left: 20px;
+    margin-bottom: 40px;
+}
+
+.year {
+    font-weight: bold;
+    color: #d4af37;
+}
+
+/* DISTINCTIONS */
+.distinctions-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    width: 80%;
+    margin: auto;
+    padding: 40px 0;
+}
+
+.distinction-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.distinction-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #000;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+.socials a {
+    color: #d4af37;
+    margin: 0 10px;
+    text-decoration: none;
+}
